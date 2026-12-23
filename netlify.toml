@@ -1,0 +1,18 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# If you host the Express + SQLite backend (server.ts) on Render, Railway, or Cloud Run,
+# uncomment the /api/* proxy below and replace YOUR_BACKEND_URL with your live backend origin
+# BEFORE the /* SPA fallback rule:
+#
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://YOUR_BACKEND_URL/api/:splat"
+#   status = 200
+#   force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

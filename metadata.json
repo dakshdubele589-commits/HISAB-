@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix HISAAB+ — Personal Finance Management",
+  "description": "Your Money. Your Control. Manage everyday expenses, track Udhaar with friends, plan budgets, analyze monthly insights, and explore investments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
